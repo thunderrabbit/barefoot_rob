@@ -127,12 +127,10 @@
       "product_id" : "prod_UlhwB5tiRW7UiG"
    },
    "im-fine" : {
-      "amount_jpy" : 2000,
-      "buy_url" : "https://buy.stripe.com/dRm1441y590H8oMaZr2sM0r",
+      "amount_jpy" : 2500,
+      "buy_url" : "https://buy.stripe.com/4gMeUUa4BccTawU5F72sM18",
       "mode" : "live",
-      "payment_link" : "plink_0TmAdW2pYT1oPdidOFkCMzit",
-      "price_id" : "price_0TmAdV2pYT1oPdid6VI9QBpg",
-      "product_id" : "prod_Ulhw1ObuiCJsQr",
+      "price_id" : "price_0UlKWp2pYT1oPdidLZvD9GeC",
       "quantity" : 20
    },
    "karma-for-todays-traveler" : {

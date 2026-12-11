@@ -83,6 +83,8 @@ this book is your invitation back to honesty with your life.
 
 👉 **Get your copy here:**
 
+**[Buy a signed copy](https://buy.stripe.com/4gMeUUa4BccTawU5F72sM18)** (US$25, A$25 or ¥2,500; delivery not included), or get it on Amazon:
+
 [![I'M FINE! book cover](https://b.robnugen.com/blog/2024/thumbs/im_fine_red_lower_1000.jpeg)](https://www.amazon.com/gp/product/B0FYQ3RHCV)
 
 > Your world needs the real you.

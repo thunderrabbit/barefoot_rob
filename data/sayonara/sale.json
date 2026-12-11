@@ -14,7 +14,7 @@
   },
   "8-mile": { "price_jpy": 500 },
   "high-fidelity": { "price_jpy": 500 },
-  "im-fine": { "price_jpy": 2000, "quantity": 20 },
+  "im-fine": { "price_jpy": 2500, "quantity": 20, "description_append": "**Signed copy:** US$25, A$25 or ¥2,500. Price does not include delivery." },
   "biolite-weatherproof-camp-light-and-charger": { "price_jpy": 4000, "sold": true },
   "air-j-foldable-solar-panel-charger": { "sold": true },
   "creatology-wood-craft-sticks": { "sold": true },

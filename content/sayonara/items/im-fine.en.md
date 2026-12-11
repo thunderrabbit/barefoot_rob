@@ -16,10 +16,10 @@ pickup: ""
 images:
   - "https://b.robnugen.com/home/tokyo/2026/p1/items/book/2026-jun-24-im-fine_1000.jpg"
 thumb: "https://b.robnugen.com/home/tokyo/2026/p1/items/book/thumbs/2026-jun-24-im-fine.jpg"
-stripe_product_id: "prod_Ulhw1ObuiCJsQr"
-stripe_price_id: "price_0TmAdV2pYT1oPdid6VI9QBpg"
-stripe_buy_url: "https://buy.stripe.com/dRm1441y590H8oMaZr2sM0r"
-price_jpy: 2000
+stripe_product_id: ""
+stripe_price_id: "price_0UlKWp2pYT1oPdidLZvD9GeC"
+stripe_buy_url: "https://buy.stripe.com/4gMeUUa4BccTawU5F72sM18"
+price_jpy: 2500
 quantity: 20
 sold: false
 draft: false
@@ -34,3 +34,5 @@ This is Rob's own book, and the signature item of the series — an emotional-aw
 
 - A signed, personalized copy straight from the author.
 - The thematic centerpiece of the Mindful Sayonara Sale, paired with the meditation segment.
+
+**Signed copy:** US$25, A$25 or ¥2,500. Price does not include delivery.

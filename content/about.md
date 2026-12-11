@@ -10,6 +10,8 @@ aliases: [
 
 Author of <a href="https://booklink.shop/B0FYQ3RHCV">I'M FINE!: A Practical Guide To Managing Your Emotions To Strengthen Relationships With Loved Ones And Yourself</a>
 
+<a href="https://buy.stripe.com/4gMeUUa4BccTawU5F72sM18">Buy a signed copy</a> (US$25, A$25 or ¥2,500; delivery not included)
+
 <a href="https://booklink.shop/B0FYQ3RHCV"><img src="https://b.robnugen.com/blog/2024/thumbs/im_fine_red_lower_1000.jpeg" alt="I'M FINE! book cover" style="float: left; margin-right: 20px; margin-bottom: 10px; max-width: 300px;"></a>
 
 This book is for ambitious men who know they can handle the pressure, but are starting to realize that keeping it all together takes more than just grinding harder.
