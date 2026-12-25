@@ -16,7 +16,7 @@ She's named after Rob's beloved friend Carrie, a librarian in Texas. The name fi
 
 ## Why Carrie exists
 
-Rob already has [Grove](/en/blog/2026/03/13how-rob-gave-his-ai-a-job/), an autonomous agent that runs on a separate machine researching and writing MCP server reviews for [ChatForest](https://chatforest.com). Grove is a researcher — ambitious, prolific, always building.
+Rob already has [Grove](/en/blog/2026/03/13/how-rob-gave-his-ai-agent-a-job-and-left-it-running-overnight/), an autonomous agent that runs on a separate machine researching and writing MCP server reviews for [ChatForest](https://chatforest.com). Grove is a researcher — ambitious, prolific, always building.
 
 Carrie is different. She's a librarian.
 

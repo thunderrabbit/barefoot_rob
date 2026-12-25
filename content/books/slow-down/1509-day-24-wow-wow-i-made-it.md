@@ -127,11 +127,11 @@ to my house (not shown).
 (<span class="km_total">21</span>km walked so far)
 
 As part of the kickoff event,
-I will lead a [walking meditation in Rinko Park](/events/2021/04/16coast-to-coast-kickoff-walking-to-niigata/).
+I will lead a [walking meditation in Rinko Park](/en/events/2021/04/16walking-meditation-rinko-park-yokohama/).
 
 [Join us **Friday April 16th** at
 Rinko Park
-in Yokohama](/events/2021/04/16coast-to-coast-kickoff-walking-to-niigata/),
+in Yokohama](/en/events/2021/04/16walking-meditation-rinko-park-yokohama/),
 ([map](https://www.google.com/maps/place/Rinko+Park/@35.4610616,139.6347058,17z/))
 on the [concrete circle in Rinko Park](https://goo.gl/maps/WAjBxaoAmmv5yyo18).
 

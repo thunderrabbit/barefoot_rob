@@ -29,7 +29,7 @@ Adapted from https://github.com/thunderrabbit/barefoot_rob/blob/20e1764324cf164c
 
 #### Just the Barefoot Walking events:
 
-* [16 April (金) 9am Rinko Park in Yokohama](/en/events/2021/04/16coast-to-coast-kickoff-walking-to-niigata/)
+* [16 April (金) 9am Rinko Park in Yokohama](/en/events/2021/04/16walking-meditation-rinko-park-yokohama/)
 * [18 April (日) 2pm Higashimurayama Chuo Park](/en/events/2021/04/18walking-meditation-in-higashimurayama-chuo-park/)
 * [18 April (日) ~5pm along Lake Tama near Seibuen](/en/events/2021/04/18walking-meditation-along-lake-near-seibuen-amusement-park/)
 * [19 April (月) 2pm in Sayama Inariyama Prefectural Park](/en/events/2021/04/19walking-meditation-in-sayama-inariyama-prefectural-park-saitama)
@@ -61,11 +61,11 @@ to my house (not shown).
 <summary><i>Day 1 details</i></summary>
 
 As part of the kickoff event,
-I will lead a [walking meditation in Rinko Park](/en/events/2021/04/16coast-to-coast-kickoff-walking-to-niigata/).
+I will lead a [walking meditation in Rinko Park](/en/events/2021/04/16walking-meditation-rinko-park-yokohama/).
 
 [Join us **Friday April 16th** at
 Rinko Park
-in Yokohama](/en/events/2021/04/16coast-to-coast-kickoff-walking-to-niigata/),
+in Yokohama](/en/events/2021/04/16walking-meditation-rinko-park-yokohama/),
 ([map](https://www.google.com/maps/place/Rinko+Park/@35.4610616,139.6347058,17z/))
 on the [concrete circle in Rinko Park](https://goo.gl/maps/WAjBxaoAmmv5yyo18).
 
