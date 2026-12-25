@@ -132,7 +132,7 @@ I built a quick self-check — 10 questions, takes two minutes.
 Nothing stored. No email required. Just for you.
 
 <div class="nav-item" style="text-align:center; margin: 30px 0;">
-<a class="pure-button" style="background-color: darkgoldenrod; font-size:1.5em" href="/offers/inbox-overflow">
+<a class="pure-button" style="background-color: darkgoldenrod; font-size:1.5em" href="/en/offerings/inbox-overflow/">
     TAKE THE SELF-CHECK
 </a>
 </div>

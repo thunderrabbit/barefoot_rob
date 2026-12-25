@@ -54,7 +54,7 @@ Still reading? Here’s a simple way forward:
 * Talk to a buddy about real stuff. He'll appreciate you reaching out.
 * If you don’t have a buddy, talk to someone you trust and be honest for five minutes.
 * If that feels hard, sit in a men’s group. (e.g. https://mkpjapan.org/)
-* If groups feel uncomfortable, reach out to me. (https://robnugen.com/contact)
+* If groups feel uncomfortable, reach out to me. (https://www.robnugen.com/en/contact/)
 * If you want anonymity, contact a lifeline. (e.g. https://telljp.com/ in Japan or https://befrienders.org/ worldwide)
 
 You can't solve your entire life with one conversation, but you can feel calmer today.
